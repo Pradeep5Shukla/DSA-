@@ -13,12 +13,14 @@ public:
             }
         }
          int tmx = INT_MIN;
+         bool found = false;
         for(int i =0;i<n;i++){
             if(arr[i]!=fmx && arr[i]!=smx){
                  tmx=max(arr[i],tmx);
+                 found = true;
             }
         }
-        if(tmx==INT_MIN) return fmx;
+        if(!found) return fmx;
         return tmx;
     }
 };
