@@ -18,7 +18,7 @@ public:
                  tmx=max(arr[i],tmx);
             }
         }
-        if(n<3) return fmx;
+        if(tmx==INT_MIN) return fmx;
         return tmx;
     }
 };

@@ -99,7 +99,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Sort Colors
 - [x] [Sort Array by Parity](./C++/Easy/941. Sort Array By Parity/)
 - [x] [Squares of a Sorted Array](./C++/Easy/1019. Squares of a Sorted Array/)
-- [x] [Third Maximum Number](./C++/Easy/414. Third Maximum Number/)
+- [x] [Third Maximum Number](./C++/Easy/Third Maximum Number/)
 - [ ] Maximum Product of Three Numbers
 - [ ] Largest Number At Least Twice of Others
 - [ ] Smallest Range I
