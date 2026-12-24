@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 238 (9.7%)
+- **Completed:** 24 / 238 (10.1%)
 
 ---
 
@@ -83,7 +83,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Remove Duplicates from Sorted Array](./C++/Easy/26. Remove Duplicates from Sorted Array/)
 - [x] [Remove Element](./C++/Easy/27. Remove Element/)
 - [ ] Remove Duplicates II
-- [ ] Duplicate Zeros
+- [x] [Duplicate Zeros](./C++/Easy/Duplicate Zeros/)
 - [ ] Merge Two Sorted Arrays
 - [ ] Plus One
 
