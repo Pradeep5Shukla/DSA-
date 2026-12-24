@@ -7,7 +7,6 @@ public:
         for(int i =1;i<n;i++){
             if(nums[i]<nums[i-1]) {
                 sum =nums[i];
-                // continue;
             }    
             else sum+=nums[i];
             maxsum = max(maxsum,sum);
