@@ -11,21 +11,6 @@ public:
             else sum+=nums[i];
             maxsum = max(maxsum,sum);
         }
-        
         return maxsum;
-
-
-        // int n = nums.size();
-        // int maxsum =0;
-        // int sum =0;
-        // for(int i =0;i<n-1;i++){
-        //     if(nums[i]>nums[i+1]){
-        //         sum =nums[i];
-        //     }
-        //     sum+=nums[i];
-        //     maxsum = max(maxsum,sum);
-        // }
-        
-        // return maxsum;
     }
 };
