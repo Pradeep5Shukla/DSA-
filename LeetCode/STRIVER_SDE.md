@@ -48,7 +48,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Greedy & Backtracking
 - [x] [Combination Sum](./C++/Medium/39. Combination Sum/)
-- [x] [Combination Sum II](./C++/Medium/Combination Sum II/)
+- [x] [Combination Sum II](./C++/Medium/40. Combination Sum II/)
 - [ ] Palindrome Partitioning
 - [ ] Permutations
 - [ ] N-Queens
