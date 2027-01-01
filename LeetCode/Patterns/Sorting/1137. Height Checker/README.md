@@ -9,7 +9,7 @@ Array, Sorting, Counting Sort, Bubble Sort
 
 ### 🚀 Performance
 - **Runtime:** 0 ms
-- **Memory:** 11.3 MB
+- **Memory:** 11.5 MB
 
 ---
 
